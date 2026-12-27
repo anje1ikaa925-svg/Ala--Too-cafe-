@@ -1,0 +1,387 @@
+/* =========================
+   АЛА-ТОО КАФЕ
+   Кыргыз улуттук стили
+========================= */
+
+:root {
+    --gold: #d6a343;
+    --dark: #352017;
+    --red: #8b3026;
+    --cream: #fff8eb;
+    --text: #3b3028;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--text);
+    background: var(--cream);
+    line-height: 1.7;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: 'Playfair Display', serif;
+}
+
+/* НАВИГАЦИЯ */
+
+.navbar {
+    background: var(--dark);
+    border-bottom: 4px solid var(--gold);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: var(--gold) !important;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: 500;
+    margin: 0 5px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--gold) !important;
+}
+
+/* БАШКЫ БЕТ */
+
+.hero-section {
+    min-height: 570px;
+    background:
+        linear-gradient(rgba(35, 20, 10, 0.65),
+        rgba(35, 20, 10, 0.65)),
+        url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600")
+        center/cover no-repeat;
+}
+
+.hero-overlay {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.hero-small {
+    color: var(--gold);
+    font-size: 24px;
+    letter-spacing: 3px;
+}
+
+.hero-section h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    font-weight: 700;
+    margin: 15px 0;
+    color: #fff;
+}
+
+.hero-description {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+/* БАСКЫЧТАР */
+
+.btn-warning {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--dark);
+    font-weight: 700;
+    padding: 12px 25px;
+    border-radius: 30px;
+}
+
+.btn-warning:hover {
+    background: #bd8730;
+    border-color: #bd8730;
+    color: white;
+}
+
+/* БӨЛҮМДӨР */
+
+.section-padding {
+    padding: 75px 0;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: var(--red);
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: var(--dark);
+    font-size: clamp(28px, 5vw, 40px);
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.section-heading h2::after {
+    content: "";
+    display: block;
+    width: 85px;
+    height: 4px;
+    background: var(--gold);
+    margin: 15px auto;
+    border-radius: 5px;
+}
+
+/* БИЗ ЖӨНҮНДӨ */
+
+#about img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border: 5px solid var(--gold);
+}
+
+#about h3 {
+    color: var(--red);
+    margin-bottom: 20px;
+}
+
+/* МЕНЮ */
+
+.menu-section {
+    background: #f5ead8;
+    border-top: 5px solid var(--gold);
+    border-bottom: 5px solid var(--gold);
+}
+
+.food-card {
+    height: 100%;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #ead7b8;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.food-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.food-card .card-body {
+    padding: 20px;
+}
+
+.food-card h5 {
+    color: var(--dark);
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.food-price {
+    color: var(--red);
+    font-size: 21px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.food-card .btn {
+    width: 100%;
+}
+
+/* ИЗДӨӨ */
+
+#menuSearch {
+    border: 2px solid var(--gold);
+    border-radius: 30px;
+    padding: 13px 20px;
+}
+
+#menuSearch:focus {
+    box-shadow: 0 0 0 3px rgba(214,163,67,0.2);
+    border-color: var(--red);
+}
+
+/* КОРЗИНА */
+
+#cart {
+    background: white;
+}
+
+#cart .table {
+    background: white;
+}
+
+#cart .table thead {
+    background: var(--dark);
+}
+
+#cartTotal {
+    color: var(--red);
+    font-weight: 700;
+}
+
+/* ФОРМАЛАР */
+
+.order-section {
+    background: #f5ead8;
+}
+
+.form-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    border-top: 5px solid var(--gold);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.form-label {
+    color: var(--dark);
+    font-weight: 700;
+}
+
+.form-control {
+    border: 1px solid #d8c4a3;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.form-control:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(214,163,67,0.2);
+}
+
+/* ЖЕТКИРҮҮ */
+
+.delivery-section {
+    background:
+        linear-gradient(rgba(53,32,23,0.9),
+        rgba(53,32,23,0.9)),
+        url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200")
+        center/cover;
+    color: white;
+}
+
+.delivery-section h2,
+.delivery-section h3 {
+    color: var(--gold);
+}
+
+.delivery-section p {
+    max-width: 650px;
+    margin: 20px auto 30px;
+    font-size: 18px;
+}
+
+/* БАЙЛАНЫШ */
+
+#contact {
+    background: white;
+}
+
+#contact p {
+    font-size: 18px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: var(--dark);
+    color: white;
+    padding: 40px 0 20px;
+    border-top: 5px solid var(--gold);
+}
+
+.footer h3 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+/* ЖҮКТӨЛҮҮ */
+
+.spinner-border {
+    color: var(--gold) !important;
+}
+
+/* КЫРГЫЗ ОЙМОСУНА ОКШОШ ДЕКОР */
+
+.section-heading span::before,
+.section-heading span::after {
+    content: " ❖ ";
+    color: var(--gold);
+}
+
+/* ТЕЛЕФОН ҮЧҮН */
+
+@media (max-width: 768px) {
+    .section-padding {
+        padding: 50px 0;
+    }
+
+    .hero-section,
+    .hero-overlay {
+        min-height: 450px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .navbar-brand {
+        font-size: 19px;
+    }
+
+    #about img {
+        height: 260px;
+    }
+
+    .food-card img {
+        height: 200px;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+}
+
+/* КИЧИНЕ ТЕЛЕФОНДОР */
+
+@media (max-width: 400px) {
+    .hero-section,
+    .hero-overlay {
+        min-height: 380px;
+    }
+
+    .hero-section h1 {
+        font-size: 38px;
+    }
+
+    .navbar-brand {
+        font-size: 16px;
+    }
+}
