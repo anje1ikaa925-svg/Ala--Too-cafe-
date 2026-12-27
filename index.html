@@ -1,1 +1,377 @@
 
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Ала-Тоо кафе — кыргыз улуттук тамактары, онлайн заказ жана жеткирүү кызматы.">
+
+    <title>Ала-Тоо кафе | Кыргыз улуттук ашканасы</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Кыргыз стилиндеги шрифт -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Өзүнчө CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- НАВИГАЦИЯ -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#home">
+            🏔️ АЛА-ТОО КАФЕ
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainMenu"
+            aria-label="Менюну ачуу">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainMenu">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Башкы бет</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">Биз жөнүндө</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#menu">Меню</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#booking">Стол брондоо</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#delivery">Жеткирүү</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Байланыш</a>
+                </li>
+            </ul>
+
+            <a href="#cart" class="btn btn-warning ms-lg-3 mt-2 mt-lg-0">
+                🛒 Корзина (<span id="cartCount">0</span>)
+            </a>
+        </div>
+    </div>
+</nav>
+
+<!-- БАШКЫ БЕТ -->
+<header id="home" class="hero-section">
+    <div class="hero-overlay">
+        <div class="container text-center">
+            <p class="hero-small">Кош келиңиздер!</p>
+
+            <h1>Ала-Тоо кафеси</h1>
+
+            <p class="hero-description">
+                Кыргыз элинин улуттук даамдары
+                жана меймандостугу бир жерде.
+            </p>
+
+            <a href="#menu" class="btn btn-warning btn-lg">
+                Менюну көрүү
+            </a>
+        </div>
+    </div>
+</header>
+
+<!-- БИЗ ЖӨНҮНДӨ -->
+<section id="about" class="section-padding">
+    <div class="container">
+        <div class="section-heading text-center">
+            <span>Биз жөнүндө</span>
+            <h2>Кыргыздын даамы — биздин сыймыгыбыз</h2>
+        </div>
+
+        <div class="row align-items-center g-4">
+            <div class="col-md-6">
+                <img
+                    src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900"
+                    class="img-fluid rounded-4 shadow"
+                    alt="Ала-Тоо кафесинин жайлуу интерьери">
+            </div>
+
+            <div class="col-md-6">
+                <h3>Улуттук ашкананын өзгөчө даамы</h3>
+
+                <p>
+                    Ала-Тоо кафесине кош келиңиздер!
+                    Биз сиздерге кыргыз элинин салттуу
+                    тамактарын жана өзгөчө даамдарын сунуштайбыз.
+                </p>
+
+                <p>
+                    Биздин максат — ар бир конокко сапаттуу
+                    тамак, жылуу мамиле жана кыргыз элине
+                    мүнөздүү меймандостук тартуулоо.
+                </p>
+
+                <p>
+                    Бизде үй-бүлөңүздөр, досторуңуздар
+                    жана жакындарыңыздар менен жагымдуу
+                    убакыт өткөрө аласыздар.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- МЕНЮ -->
+<section id="menu" class="section-padding menu-section">
+    <div class="container">
+        <div class="section-heading text-center">
+            <span>Биздин меню</span>
+            <h2>Улуттук тамактарыбыз</h2>
+            <p>Жактырган тамагыңызды тандап, заказ бериңиз.</p>
+        </div>
+
+        <div class="row mb-4">
+            <div class="col-md-6 mx-auto">
+                <input
+                    type="search"
+                    id="menuSearch"
+                    class="form-control form-control-lg"
+                    placeholder="Тамактын атын издөө..."
+                    aria-label="Менюдан тамак издөө">
+            </div>
+        </div>
+
+        <!-- JavaScript API аркылуу толтурулат -->
+        <div id="menuGrid" class="row g-4">
+            <div class="col-12 text-center">
+                <div class="spinner-border text-warning" role="status">
+                    <span class="visually-hidden">Жүктөлүүдө...</span>
+                </div>
+                <p>Меню жүктөлүүдө...</p>
+            </div>
+        </div>
+
+        <div id="menuError" class="alert alert-warning d-none mt-3" role="alert">
+            Менюну жүктөөдө ката кетти.
+        </div>
+    </div>
+</section>
+
+<!-- КОРЗИНА -->
+<section id="cart" class="section-padding">
+    <div class="container">
+        <div class="section-heading text-center">
+            <span>Сатып алуу</span>
+            <h2>Менин корзинам</h2>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table table-bordered align-middle text-center">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Тамак</th>
+                        <th>Баасы</th>
+                        <th>Саны</th>
+                        <th>Жалпы</th>
+                        <th>Өчүрүү</th>
+                    </tr>
+                </thead>
+
+                <tbody id="cartItems">
+                    <tr>
+                        <td colspan="5">Корзина азырынча бош.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="text-end">
+            <h4>Жалпы сумма: <span id="cartTotal">0</span> сом</h4>
+            <button id="clearCart" class="btn btn-outline-danger">
+                Корзинаны тазалоо
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- ЗАКАЗ БЕРҮҮ -->
+<section id="order" class="section-padding order-section">
+    <div class="container">
+        <div class="section-heading text-center">
+            <span>Онлайн заказ</span>
+            <h2>Заказ берүү</h2>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-7">
+                <form id="orderForm" class="form-card">
+                    <div class="mb-3">
+                        <label for="orderName" class="form-label">
+                            Атыңыз
+                        </label>
+                        <input type="text" id="orderName"
+                            class="form-control"
+                            placeholder="Атыңызды жазыңыз"
+                            required minlength="2">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="orderPhone" class="form-label">
+                            Телефон номериңиз
+                        </label>
+                        <input type="tel" id="orderPhone"
+                            class="form-control"
+                            placeholder="+996 700 000 000"
+                            required pattern="^\+?[0-9\s()-]{9,20}$">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="orderAddress" class="form-label">
+                            Жеткирүү дареги
+                        </label>
+                        <textarea id="orderAddress"
+                            class="form-control"
+                            rows="3"
+                            placeholder="Дарегиңизди жазыңыз"
+                            required minlength="5"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-warning w-100">
+                        Заказды ырастоо
+                    </button>
+
+                    <div id="orderMessage"
+                        class="alert d-none mt-3"
+                        role="status"
+                        aria-live="polite">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- СТОЛ БРОНДОО -->
+<section id="booking" class="section-padding">
+    <div class="container">
+        <div class="section-heading text-center">
+            <span>Конокторубуз үчүн</span>
+            <h2>Столду алдын ала брондоо</h2>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-7">
+                <form id="bookingForm" class="form-card">
+                    <div class="mb-3">
+                        <label for="bookingName" class="form-label">
+                            Атыңыз
+                        </label>
+                        <input type="text" id="bookingName"
+                            class="form-control" required minlength="2">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="bookingPhone" class="form-label">
+                            Телефон номериңиз
+                        </label>
+                        <input type="tel" id="bookingPhone"
+                            class="form-control"
+                            placeholder="+996 700 000 000"
+                            required pattern="^\+?[0-9\s()-]{9,20}$">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="bookingDate" class="form-label">
+                            Келүү күнү
+                        </label>
+                        <input type="date" id="bookingDate"
+                            class="form-control" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="bookingGuests" class="form-label">
+                            Коноктордун саны
+                        </label>
+                        <input type="number" id="bookingGuests"
+                            class="form-control"
+                            min="1" max="30" value="2" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-warning w-100">
+                        Столду брондоо
+                    </button>
+
+                    <div id="bookingMessage"
+                        class="alert d-none mt-3"
+                        role="status"
+                        aria-live="polite">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ЖЕТКИРҮҮ -->
+<section id="delivery" class="section-padding delivery-section">
+    <div class="container text-center">
+        <div class="section-heading">
+            <span>Биздин кызмат</span>
+            <h2>Үйүңүзгө жеткирүү</h2>
+        </div>
+
+        <h3>Сүйүктүү тамагыңыз үйүңүздө!</h3>
+
+        <p>
+            Бизден онлайн заказ бериңиз.
+            Тамактарыбызды сиз көрсөткөн дарекке
+            жеткирүү кызматын уюштурууга жардам беребиз.
+        </p>
+
+        <a href="#order" class="btn btn-warning btn-lg">
+            Заказ берүү
+        </a>
+    </div>
+</section>
+
+<!-- БАЙЛАНЫШ -->
+<section id="contact" class="section-padding">
+    <div class="container text-center">
+        <div class="section-heading">
+            <span>Биз менен байланыш</span>
+            <h2>Ала-Тоо кафе</h2>
+        </div>
+
+        <p>📍 Дарек: Бишкек шаары</p>
+        <p>📞 Телефон: +996 508 301 109</p>
+        <p>🕒 Иштөө убактысы: 09:00 – 23:00</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container text-center">
+        <h3>🏔️ Ала-Тоо кафе</h3>
+
+        <p>Кыргыздын даамы — биздин сыймыгыбыз!</p>
+
+        <p>
+            © 2026 Ала-Тоо кафе. Бардык укуктар корголгон.
+        </p>
+    </div>
+</footer>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
