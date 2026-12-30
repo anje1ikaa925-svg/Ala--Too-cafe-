@@ -59,7 +59,7 @@ const foods = [
         description: "Даамдуу эттүү манты.",
         price: 280,
         category: "Улуттук тамак",
-        image: "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600"
+        image: "manty.jpg"
     },
     {
         id: 3,
