@@ -67,7 +67,7 @@ const foods = [
         description: "Колго жасалган кесме жана эт.",
         price: 320,
         category: "Ысык тамак",
-        image: "images..webp"
+        image: "lagman..webp"
     },
     {
         id: 4,
