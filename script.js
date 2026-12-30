@@ -51,7 +51,7 @@ const foods = [
         description: "Кыргыз элинин сыймыктуу улуттук тамагы.",
         price: 450,
         category: "Улуттук тамак",
-        image: "https://images.unsplash.com/photo-1547592180-85f173990554?w=600"
+        image: "beshbarmak.jpg.jpg"
     },
     {
         id: 2,
