@@ -67,7 +67,7 @@ const foods = [
         description: "Колго жасалган кесме жана эт.",
         price: 320,
         category: "Ысык тамак",
-        image: "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600"
+        image: "images..webp"
     },
     {
         id: 4,
