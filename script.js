@@ -554,10 +554,13 @@ function showMessage(message, type) {
 
 // 12. САЙТТЫ ИШКЕ КИРГИЗҮҮ
 
-document.addEventListener("DOMContentLoaded", function () {
+function initializeSite() {
     renderCart();
     loadMenu();
-});
-document.addEventListener("DOMContentLoaded", function () {
-    loadMenu();
-});
+}
+
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initializeSite);
+} else {
+    initializeSite();
+}
