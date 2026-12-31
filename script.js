@@ -91,7 +91,7 @@ const foods = [
         description: "Духовкада бышырылган даамдуу самсы.",
         price: 100,
         category: "Камыр тамак",
-        image: "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"
+        image: "samsy.jpg.jpg"
     },
     {
         id: 7,
