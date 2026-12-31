@@ -99,7 +99,7 @@ const foods = [
         description: "Даамдуу эттүү майда камыр тамак.",
         price: 270,
         category: "Ысык тамак",
-        image: "https://images.unsplash.com/photo-1563379091339-03246963d51a?w=600"
+        image: "chuchvara.jpg.jpg"
     },
     {
         id: 8,
