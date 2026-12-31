@@ -558,3 +558,6 @@ document.addEventListener("DOMContentLoaded", function () {
     renderCart();
     loadMenu();
 });
+document.addEventListener("DOMContentLoaded", function () {
+    loadMenu();
+});
