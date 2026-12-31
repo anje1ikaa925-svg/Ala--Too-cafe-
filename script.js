@@ -75,7 +75,7 @@ const foods = [
         description: "Эт, күрүч жана сабиз менен даярдалат.",
         price: 300,
         category: "Ысык тамак",
-        image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600"
+        image: "paloo.webp"
     },
     {
         id: 5,
