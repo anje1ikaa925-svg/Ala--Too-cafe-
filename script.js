@@ -83,7 +83,7 @@ const foods = [
         description: "Салттуу кыргыз эт тамагы.",
         price: 420,
         category: "Улуттук тамак",
-        image: "https://images.unsplash.com/photo-1544025162-d76694265947?w=600"
+        image: "kuurdak.webp"
     },
     {
         id: 6,
