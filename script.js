@@ -51,7 +51,7 @@ const foods = [
         description: "Кыргыз элинин сыймыктуу улуттук тамагы.",
         price: 450,
         category: "Улуттук тамак",
-        image: "images/beshbarmak.jpg.jpg"
+        image: "images/beshbarmak.jpg"
     },
     {
         id: 2,
