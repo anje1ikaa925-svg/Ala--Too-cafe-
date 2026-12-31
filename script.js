@@ -107,7 +107,7 @@ const foods = [
         description: "Кыргыздын салттуу камыр тамагы.",
         price: 120,
         category: "Камыр тамак",
-        image: "https://images.unsplash.com/photo-1608198093002-ad4e005484f4?w=600"
+        image: "boorsok.jpg.webp"
     }
 ];
 
