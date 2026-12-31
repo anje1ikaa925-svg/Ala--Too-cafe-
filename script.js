@@ -59,7 +59,7 @@ const foods = [
         description: "Даамдуу эттүү манты.",
         price: 280,
         category: "Улуттук тамак",
-        image: "manty.jpg"
+        image: "images/manty.jpg"
     },
     {
         id: 3,
@@ -67,7 +67,7 @@ const foods = [
         description: "Колго жасалган кесме жана эт.",
         price: 320,
         category: "Ысык тамак",
-        image: "lagman..webp"
+        image: "images/lagman..webp"
     },
     {
         id: 4,
@@ -75,7 +75,7 @@ const foods = [
         description: "Эт, күрүч жана сабиз менен даярдалат.",
         price: 300,
         category: "Ысык тамак",
-        image: "paloo.webp"
+        image: "images/paloo.webp"
     },
     {
         id: 5,
@@ -83,7 +83,7 @@ const foods = [
         description: "Салттуу кыргыз эт тамагы.",
         price: 420,
         category: "Улуттук тамак",
-        image: "kuurdak.webp"
+        image: "images/kuurdak.webp"
     },
     {
         id: 6,
@@ -91,7 +91,7 @@ const foods = [
         description: "Духовкада бышырылган даамдуу самсы.",
         price: 100,
         category: "Камыр тамак",
-        image: "samsy.jpg.jpg"
+        image: "images/samsy.jpg.jpg"
     },
     {
         id: 7,
@@ -99,7 +99,7 @@ const foods = [
         description: "Даамдуу эттүү майда камыр тамак.",
         price: 270,
         category: "Ысык тамак",
-        image: "chuchvara.jpg.jpg"
+        image: "images/chuchvara.jpg.jpg"
     },
     {
         id: 8,
@@ -107,7 +107,7 @@ const foods = [
         description: "Кыргыздын салттуу камыр тамагы.",
         price: 120,
         category: "Камыр тамак",
-        image: "boorsok.jpg.webp"
+        image: "images/boorsok.jpg.webp"
     }
 ];
 
