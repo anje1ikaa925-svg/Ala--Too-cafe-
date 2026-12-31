@@ -47,7 +47,7 @@ function saveCart() {
 const foods = [
     {
         id: 1,
-        name: "Бешбармак"
+        name: "Бешбармак",
         description: "Кыргыз элинин сыймыктуу улуттук тамагы.",
         price: 450,
         category: "Улуттук тамак",
